@@ -3,7 +3,7 @@
 
 package:
   name: r-fitdistrplus
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e8b7d96303229f70e780187dafc2e1caef825bd0b739413f69eb27e08c89298d
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
